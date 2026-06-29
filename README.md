@@ -35,6 +35,8 @@ Before you begin, ensure you have the following installed and configured:
 
 ---
 
+🤝 Contributing
+
 Watch my video and subscribe to my youtube channel for more useful information.
 
 Thank you.
